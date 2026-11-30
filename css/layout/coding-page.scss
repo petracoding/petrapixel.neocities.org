@@ -397,6 +397,12 @@
     margin-top: 0.5em;
   }
 
+  .coding-navigation-category__title {
+    .aside-nav__new {
+      display: none;
+    }
+  }
+
   .coding-navigation-category {
     margin: 0 2px;
     min-width: 25vw;
@@ -412,7 +418,7 @@
     ul {
       font-size: 0.95em;
 
-      li a small {
+      li a small:not(.aside-nav__new) {
         display: none !important;
       }
     }

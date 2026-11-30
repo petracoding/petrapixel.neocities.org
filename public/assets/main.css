@@ -12970,6 +12970,7 @@ header {
   body {
     margin: 0;
     padding-top: 0;
+    overflow-x: hidden;
   }
   header {
     margin-bottom: 0;
@@ -13524,6 +13525,9 @@ header {
 .aside-stats {
   margin-top: 30px;
 }
+.aside-stats img[src*="88x31.lol"] {
+  filter: brightness(0.95);
+}
 
 /*----------  Currently  ----------*/
 .aside-currently-list {
@@ -13962,9 +13966,6 @@ header {
   .changelog {
     margin-top: 5px;
   }
-  .aside-nav__new {
-    display: none;
-  }
   .aside-nav li {
     margin-right: 0;
   }
@@ -14018,7 +14019,7 @@ header {
     border-top-right-radius: 5px;
     border-bottom-left-radius: 0;
     border-bottom-right-radius: 0;
-    border-right: 2px solid;
+    border-right: var(--mainBorder);
   }
   .aside--right {
     border-bottom-left-radius: 5px;
@@ -15164,6 +15165,9 @@ img[src*="i.imgur.com"] {
     flex-wrap: wrap;
     margin-top: 0.5em;
   }
+  .coding-navigation-category__title .aside-nav__new {
+    display: none;
+  }
   .coding-navigation-category {
     margin: 0 2px;
     min-width: 25vw;
@@ -15177,7 +15181,7 @@ img[src*="i.imgur.com"] {
   .coding-navigation-category ul {
     font-size: 0.95em;
   }
-  .coding-navigation-category ul li a small {
+  .coding-navigation-category ul li a small:not(.aside-nav__new) {
     display: none !important;
   }
   .coding-navigation-category__title a {
@@ -17264,6 +17268,9 @@ section .blinkies {
   image-rendering: auto;
 }
 
+.hello-its-me-content {
+  z-index: 1;
+}
 .hello-its-me-content p:nth-child(2) {
   padding-left: 150px;
 }
@@ -20011,6 +20018,7 @@ body.dark-mode .aside .gs-imageResult a.gs-title:visited b {
   .aside-other-sites,
   .aside-nav li a img:not([src*="link.png"]),
   .aside-nav li summary img:not([src*="link.png"]),
+  .aside-blog,
   .aside__dinos,
   img[src*="coffee.gif"],
   img[src*="layout/new.gif"],
@@ -20066,6 +20074,7 @@ body.dark-mode .aside .gs-imageResult a.gs-title:visited b {
 .reduced-motion .aside-other-sites,
 .reduced-motion .aside-nav li a img:not([src*="link.png"]),
 .reduced-motion .aside-nav li summary img:not([src*="link.png"]),
+.reduced-motion .aside-blog,
 .reduced-motion .aside__dinos,
 .reduced-motion img[src*="coffee.gif"],
 .reduced-motion img[src*="layout/new.gif"],

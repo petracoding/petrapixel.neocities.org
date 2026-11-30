@@ -208,6 +208,8 @@
 }
 
 .hello-its-me-content {
+  z-index: 1;
+
   p:nth-child(2) {
     padding-left: 150px;
   }

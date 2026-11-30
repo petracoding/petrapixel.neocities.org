@@ -1,5 +1,6 @@
 [
-  { "date": "2026-11-XX", "text": "TEMPLATE", "link": "/" },
+  { "date": "2026-12-XX", "text": "TEMPLATE", "link": "/" },
+  { "date": "2026-11-30", "text": "Advent calendar is up!", "link": "/fun/advent-calendar-2026" },
   { "date": "2026-11-16", "text": "Upvote widget!", "link": "/coding/upvote-widget" },
   { "date": "2026-11-15", "text": "Comments are back open :)", "link": "/" },
   { "date": "2026-11-14", "text": "This year's advent calendar is here!", "link": "/fun/advent-calendar-2026" },

@@ -648,6 +648,10 @@
 
 .aside-stats {
   margin-top: 30px;
+
+  img[src*="88x31.lol"] {
+    filter: brightness(0.95);
+  }
 }
 
 /*----------  Currently  ----------*/
@@ -1205,10 +1209,6 @@
     margin-top: 5px;
   }
 
-  .aside-nav__new {
-    display: none;
-  }
-
   .aside-nav li {
     margin-right: 0;
   }
@@ -1277,7 +1277,7 @@
     border-top-right-radius: 5px;
     border-bottom-left-radius: 0;
     border-bottom-right-radius: 0;
-    border-right: 2px solid;
+    border-right: var(--mainBorder);
   }
 
   .aside--right {
